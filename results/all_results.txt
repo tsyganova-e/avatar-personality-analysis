@@ -1,0 +1,162 @@
+======================================================================
+АНАЛИЗ: check_normality.py (проверка нормальности шкал BF)
+======================================================================
+Выборка: N = 1174
+
+Результаты проверки нормальности:
+Шкала    n  Среднее  Ст.откл  Асимметрия  Эксцесс  Shapiro_p  D_Agostino_p     KS_p         Вывод
+  BF1 1174    45.82    10.49      -0.219   -0.171   0.000008      0.004372 0.018984 Не нормальное
+  BF2 1174    49.01    10.83      -0.255   -0.282   0.000001      0.000154 0.000231 Не нормальное
+  BF3 1174    49.24    11.41      -0.178   -0.447   0.000001      0.000014 0.018766 Не нормальное
+  BF4 1174    55.64    12.89      -0.531   -0.279   0.000000      0.000000 0.000000 Не нормальное
+  BF5 1174    55.13     8.62      -0.659    0.809   0.000000      0.000000 0.000001 Не нормальное
+
+Интерпретация: если p-value < 0.05, гипотеза о нормальности отвергается.
+Это обосновывает использование непараметрических тестов (Краскел-Уоллис, Данн).
+Гистограммы и Q-Q plots сохранены в папке plots/
+
+======================================================================
+
+======================================================================
+АНАЛИЗ: replicate_experiment.py (H1: семантические признаки)
+======================================================================
+Описательные статистики сохранены в results/descriptive_stats_by_group.csv
+
+=== Сводка критерия Краскела–Уоллиса ===
+       feature scale  brown_forsythe_stat  brown_forsythe_p  kruskal_H  kruskal_p  epsilon_sq significant
+   faces_count   BF1                0.752            0.4716     14.797     0.0006      0.0109         yes
+   faces_count   BF2                3.102            0.0453      2.753     0.2525      0.0006          no
+   faces_count   BF3                6.730            0.0012     18.432     0.0001      0.0140         yes
+   faces_count   BF4                0.334            0.7158      2.375     0.3050      0.0003          no
+   faces_count   BF5                2.368            0.0941      1.877     0.3913      0.0000          no
+ persons_count   BF1                0.262            0.7696     42.690     0.0000      0.0347         yes
+ persons_count   BF2                2.274            0.1033      7.670     0.0216      0.0048         yes
+ persons_count   BF3                3.525            0.0298     29.046     0.0000      0.0231         yes
+ persons_count   BF4                2.254            0.1054      7.927     0.0190      0.0051         yes
+ persons_count   BF5                0.232            0.7928      5.452     0.0655      0.0029          no
+ animals_count   BF1                1.887            0.1520      7.698     0.0213      0.0049         yes
+ animals_count   BF2                0.362            0.6961      0.160     0.9229      0.0000          no
+ animals_count   BF3                2.412            0.0901      7.194     0.0274      0.0044         yes
+ animals_count   BF4                0.459            0.6322      4.205     0.1221      0.0019          no
+ animals_count   BF5                0.030            0.9709      0.967     0.6166      0.0000          no
+unique_classes   BF1                0.075            0.9276     18.624     0.0001      0.0142         yes
+unique_classes   BF2                0.946            0.3885      2.296     0.3173      0.0003          no
+unique_classes   BF3                1.326            0.2660     11.697     0.0029      0.0083         yes
+unique_classes   BF4                3.880            0.0209      0.333     0.8467      0.0000          no
+unique_classes   BF5                0.443            0.6421      1.135     0.5669      0.0000          no
+
+=== Попарные сравнения Данна (p_adj < 0.05) ===
+       feature scale comparison  p_adj significant
+   faces_count   BF1     0 vs 1 0.0004         yes
+   faces_count   BF3     0 vs 1 0.0001         yes
+ persons_count   BF1     0 vs 1 0.0000         yes
+ persons_count   BF1    0 vs 2+ 0.0000         yes
+ persons_count   BF2     0 vs 1 0.0354         yes
+ persons_count   BF2    0 vs 2+ 0.0331         yes
+ persons_count   BF3     0 vs 1 0.0000         yes
+ persons_count   BF3    0 vs 2+ 0.0000         yes
+ persons_count   BF4    0 vs 2+ 0.0290         yes
+ persons_count   BF4    1 vs 2+ 0.0466         yes
+ animals_count   BF3     0 vs 1 0.0344         yes
+unique_classes   BF1     0 vs 1 0.0003         yes
+unique_classes   BF1    0 vs 2+ 0.0001         yes
+unique_classes   BF3     0 vs 1 0.0175         yes
+unique_classes   BF3    0 vs 2+ 0.0020         yes
+
+Boxplots сохранены в папку plots/ (10 шт.)
+Heatmap p-value сохранён в plots/heatmap_kruskal_pvalues.png
+
+======================================================================
+
+======================================================================
+АНАЛИЗ: final_analysis.py
+======================================================================
+Признаки уже извлечены, загружаю готовый CSV...
+Всего записей: 1174
+Хитмап сохранён в plots/heatmap.png
+Таблица корреляций сохранена в results/correlation_results.csv
+
+=== ЗНАЧИМЫЕ КОРРЕЛЯЦИИ (p<0.05) ===
+       feature bf_scale  pearson_r  pearson_p  spearman_rho  spearman_p
+   faces_count      BF1      0.062     0.0329         0.097      0.0009
+   faces_count      BF3      0.094     0.0013         0.109      0.0002
+ persons_count      BF1      0.132     0.0000         0.167      0.0000
+ persons_count      BF2      0.078     0.0075         0.072      0.0137
+ persons_count      BF3      0.133     0.0000         0.147      0.0000
+ persons_count      BF4     -0.062     0.0339        -0.080      0.0059
+ animals_count      BF1     -0.071     0.0144        -0.070      0.0159
+ animals_count      BF3     -0.077     0.0080        -0.078      0.0073
+ animals_count      BF4      0.063     0.0313         0.044      0.1331
+unique_classes      BF1      0.098     0.0008         0.095      0.0011
+unique_classes      BF2      0.065     0.0252         0.058      0.0486
+unique_classes      BF3      0.090     0.0021         0.092      0.0016
+
+=== ЗНАЧИМЫЕ РЕЗУЛЬТАТЫ КРАСКЕЛА-УОЛЛИСА (p<0.05) ===
+       feature scale      H      p
+   faces_count   BF1 14.797 0.0006
+   faces_count   BF3 18.432 0.0001
+ persons_count   BF1 42.690 0.0000
+ persons_count   BF2  7.670 0.0216
+ persons_count   BF3 29.046 0.0000
+ persons_count   BF4  7.927 0.0190
+ animals_count   BF1  7.698 0.0213
+ animals_count   BF3  7.194 0.0274
+unique_classes   BF1 18.624 0.0001
+unique_classes   BF3 11.697 0.0029
+
+=== ПОПАРНЫЕ СРАВНЕНИЯ (p_adj<0.05) ===
+       feature scale comparison  p_adj direction
+   faces_count   BF1     0 vs 1 0.0004       1>0
+   faces_count   BF3     0 vs 1 0.0001       1>0
+ persons_count   BF1     0 vs 1 0.0000       1>0
+ persons_count   BF1    0 vs 2+ 0.0000      2+>0
+ persons_count   BF2     0 vs 1 0.0354       1>0
+ persons_count   BF2    0 vs 2+ 0.0331      2+>0
+ persons_count   BF3     0 vs 1 0.0000       1>0
+ persons_count   BF3    0 vs 2+ 0.0000      2+>0
+ persons_count   BF4    0 vs 2+ 0.0290      0>2+
+ persons_count   BF4    1 vs 2+ 0.0466      1>2+
+ animals_count   BF3     0 vs 1 0.0344       0>1
+unique_classes   BF1     0 vs 1 0.0003       1>0
+unique_classes   BF1    0 vs 2+ 0.0001      2+>0
+unique_classes   BF3     0 vs 1 0.0175       1>0
+unique_classes   BF3    0 vs 2+ 0.0020      2+>0
+
+======================================================================
+
+======================================================================
+АНАЛИЗ: extract_emotions.py
+======================================================================
+Успешно обработано: 1174 из 1174
+Результаты сохранены в data\emotions_features.csv
+======================================================================
+
+======================================================================
+АНАЛИЗ: analyze_emotions.py (Связь эмоций и Big Five)
+======================================================================
+Всего записей после объединения: 1174
+Записей с лицами (для анализа эмоций): 627
+
+Распределение доминирующих эмоций на аватарках с лицами:
+dominant_emotion
+neutral     230
+sad         136
+happy       110
+fear        103
+angry        39
+surprise      8
+disgust       1
+
+=== РЕЗУЛЬТАТЫ КРАСКЕЛА-УОЛЛИСА (Эмоция vs Big Five) ===
+BF1: H = 1.59, p = 0.9021 
+BF2: H = 3.84, p = 0.5719 
+BF3: H = 2.39, p = 0.7924 
+BF4: H = 8.10, p = 0.1508 
+BF5: H = 1.55, p = 0.9070 
+
+=== КОРРЕЛЯЦИИ СПИРМЕНА (Вероятности эмоций vs Big Five) ===
+emotion_fear <-> BF1: ρ = 0.084, p = 0.0348
+
+Анализ завершен.
+======================================================================
+
