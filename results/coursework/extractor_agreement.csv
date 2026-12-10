@@ -1,0 +1,11 @@
+task,original,alternative,n,agreement,mean_absolute_difference
+face_count,faces_count,yunet_faces,120,0.5833333333333334,0.425
+people_count,persons_count,nano_people,120,0.8666666666666667,0.15833333333333333
+animals_count,animals_count,nano_animals,120,0.9416666666666667,0.10833333333333334
+object_classes,unique_classes,nano_classes,120,0.6416666666666667,0.4
+pose_count,pose_n_pose_person_count,pose_s_pose_person_count,120,0.9,0.1
+expression,hse_label,fer_label,75,0.6133333333333333,
+expression_cached,hse_label,dominant_emotion,49,0.4489795918367347,
+estimated_gender,ff_gender,gender,71,0.8450704225352113,
+text_present,has_text,tess_text,120,0.8833333333333333,
+estimated_age_band,ff_age,insightface_age_band,71,0.43661971830985913,
