@@ -1,0 +1,16 @@
+hypothesis,feature,scale,group,n,q1,median,q3
+H4,unique_classes,BF1,0,82,34.25,42.5,47.0
+H4,unique_classes,BF1,1,649,39.0,46.0,53.0
+H4,unique_classes,BF1,2+,443,40.0,47.0,54.0
+H4,unique_classes,BF2,0,82,40.5,47.0,56.75
+H4,unique_classes,BF2,1,649,41.0,49.0,57.0
+H4,unique_classes,BF2,2+,443,43.0,51.0,57.0
+H4,unique_classes,BF3,0,82,37.0,46.0,54.0
+H4,unique_classes,BF3,1,649,41.0,49.0,58.0
+H4,unique_classes,BF3,2+,443,43.0,51.0,58.0
+H4,unique_classes,BF4,0,82,51.0,56.0,65.0
+H4,unique_classes,BF4,1,649,47.0,57.0,67.0
+H4,unique_classes,BF4,2+,443,46.0,57.0,66.0
+H4,unique_classes,BF5,0,82,50.25,55.0,60.0
+H4,unique_classes,BF5,1,649,51.0,55.0,61.0
+H4,unique_classes,BF5,2+,443,51.0,57.0,61.0
