@@ -1,0 +1,5 @@
+task,model_a,model_b,n,a_correct_only,b_correct_only,p_exact
+face,Haar,YuNet,30,1,7,0.0703125
+torso,YOLOv8n-pose,YOLOv8s-pose,34,0,0,1.0
+wrist,YOLOv8n-pose,YOLOv8s-pose,30,0,3,0.25
+text,EasyOCR,Tesseract 5,36,2,0,0.5

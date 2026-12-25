@@ -1,0 +1,9 @@
+feature,available,positive,zero,missing,accounts
+faces_manual,200,125,75,0,163
+persons_manual,199,168,31,1,162
+animals_manual,199,14,185,1,163
+torso,200,64,136,0,163
+wrist,200,91,109,0,163
+smile,122,59,63,78,108
+text,200,13,187,0,163
+outdoor,148,64,84,52,129

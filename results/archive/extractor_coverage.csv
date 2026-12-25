@@ -1,0 +1,7 @@
+model,n,positive,median_ms
+Haar,120,57,
+YuNet,120,75,30.544563000034945
+YOLOv8n-pose,120,101,109.24751700008528
+YOLOv8s-pose,120,100,252.7175669999906
+EasyOCR,120,14,
+Tesseract 5,120,0,

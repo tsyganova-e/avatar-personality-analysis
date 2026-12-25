@@ -1,0 +1,20 @@
+{
+  "photos": 1174,
+  "accounts": 500,
+  "accounts_multiple": 273,
+  "catalog_photos": 825,
+  "catalog_accounts": 383,
+  "catalog_duplicate_flags": 7,
+  "manual_photos": 200,
+  "manual_accounts": 163,
+  "manual_catalog_overlap": 136,
+  "manual_ambiguous_rows": 5,
+  "primary_tests": 20,
+  "primary_significant": 6,
+  "archive_tests": 300,
+  "archive_significant": 22,
+  "automatic_tests": 40,
+  "automatic_significant": 2,
+  "manual_tests": 40,
+  "manual_significant": 1
+}
