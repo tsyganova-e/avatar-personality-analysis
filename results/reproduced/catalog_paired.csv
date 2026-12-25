@@ -1,0 +1,5 @@
+feature,model,n,correct,MAE
+faces,catalog,45,40,0.1111111111111111
+faces,baseline,45,30,0.35555555555555557
+persons,catalog,27,20,0.5555555555555556
+persons,baseline,27,21,1.0
